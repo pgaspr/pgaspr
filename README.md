@@ -6,7 +6,7 @@
 <br/>
 
 ## 💫 Sobre Mim
-Sou um estudante apaixonado por Engenharia Informática, atualmente a estudar na **Universidade do Minho**, em Braga, Portugal. Adoro explorar novas tecnologias e resolver problemas complexos através do código.
+Sou um estudante de Engenharia Informática, atualmente a estudar na **Universidade do Minho**, em Braga, Portugal. Adoro explorar novas tecnologias e resolver problemas complexos.
 
 ---
 
